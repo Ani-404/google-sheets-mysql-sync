@@ -1,12 +1,13 @@
 ############################################
-# Node.js
+# Python
 ############################################
 
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
 
 ############################################
 # Environment variables
