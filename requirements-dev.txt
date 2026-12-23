@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8.4,<10
+httpx2>=2.15,<3
+quickjs-ng>=0.18,<0.19

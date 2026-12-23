@@ -1,0 +1,10 @@
+fastapi>=0.168,<1
+uvicorn>=0.34,<1
+SQLAlchemy>=2.0.44,<2.1
+PyMySQL[rsa]>=1.1.1,<2
+python-dotenv>=1.0,<2
+google-api-python-client>=2.150,<3
+google-auth>=2.35,<3
+google-auth-httplib2>=0.2,<1
+httplib2>=0.22,<1
+pydantic>=2.12,<3
